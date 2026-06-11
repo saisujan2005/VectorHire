@@ -1,0 +1,9 @@
+# Optional packages for stronger dense retrieval / reranking.
+# Keep these out of the final constrained ranking path unless they are installed locally
+# and the generated artifacts are produced before the ranking step.
+
+PyYAML>=6.0
+numpy>=1.24
+scikit-learn>=1.3
+sentence-transformers>=2.7
+faiss-cpu>=1.8

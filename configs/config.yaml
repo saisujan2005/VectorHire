@@ -1,0 +1,25 @@
+challenge_zip: "C:/Users/saisu/Downloads/[PUB] India_runs_data_and_ai_challenge.zip"
+
+paths:
+  raw_dir: "data/raw"
+  processed_dir: "data/processed"
+  indexes_dir: "data/indexes"
+  outputs_dir: "outputs"
+
+files:
+  candidates_jsonl: "data/raw/candidates.jsonl"
+  job_description_txt: "data/processed/job_description.txt"
+  candidates_flat: "data/processed/candidates_flat.jsonl"
+  sparse_index: "data/indexes/sparse_scores.pkl"
+  submission: "outputs/submission.csv"
+
+retrieval:
+  top_k: 3000
+  sparse_profile_weight: 0.25
+  sparse_career_weight: 0.45
+  sparse_skills_weight: 0.30
+
+ranking:
+  shortlist_k: 500
+  final_k: 100
+  cross_encoder_enabled: false

@@ -1,0 +1,94 @@
+role_titles:
+  strong:
+    - ai engineer
+    - ml engineer
+    - machine learning engineer
+    - data scientist
+    - search engineer
+    - recommendation engineer
+    - ranking engineer
+    - applied scientist
+    - nlp engineer
+  adjacent:
+    - backend engineer
+    - data engineer
+    - software engineer
+    - platform engineer
+
+must_have_skills:
+  - python
+  - embeddings
+  - retrieval
+  - ranking
+  - search
+  - recommender systems
+  - vector database
+  - faiss
+  - qdrant
+  - milvus
+  - elasticsearch
+  - opensearch
+  - sentence-transformers
+  - bge
+  - e5
+  - bm25
+  - ndcg
+  - mrr
+  - map
+  - ab testing
+
+preferred_skills:
+  - llm
+  - fine-tuning
+  - lora
+  - qlora
+  - peft
+  - learning to rank
+  - xgboost
+  - airflow
+  - spark
+  - kubernetes
+
+positive_phrases:
+  - production
+  - deployed
+  - shipped
+  - real users
+  - scale
+  - evaluation framework
+  - recruiter
+  - marketplace
+  - product company
+
+negative_phrases:
+  - pure research
+  - academic lab
+  - tutorial
+  - langchain tutorial
+  - computer vision
+  - speech recognition
+  - robotics
+
+consulting_companies:
+  - tcs
+  - infosys
+  - wipro
+  - accenture
+  - cognizant
+  - capgemini
+  - hcl
+  - tech mahindra
+  - mindtree
+
+preferred_locations:
+  - pune
+  - noida
+  - delhi
+  - gurgaon
+  - gurugram
+  - ncr
+  - mumbai
+  - hyderabad
+  - bangalore
+  - bengaluru
+  - india

@@ -1,0 +1,15 @@
+scorecard:
+  skill_match: 30
+  experience_fit: 20
+  career_relevance: 20
+  behavioral_signals: 15
+  activity_availability: 10
+  location_fit: 5
+
+penalties:
+  consulting_only: 8
+  inactive: 8
+  long_notice: 5
+  keyword_stuffing: 8
+  pure_research: 8
+  non_relevant_domain: 6
